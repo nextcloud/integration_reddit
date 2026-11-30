@@ -10,18 +10,22 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## 2.4.1 - 2026-11-30
+
 ### Changed
 
-- Run the frontend unit tests in CI
+- Mark the app as deprecated: it is no longer maintained, and this is its last release
+- Run the frontend and PHP unit tests in CI
 - Drop moment from the dashboard widget, which no longer needed it
 - Load the app's settings only on the requests that read them, instead of on every request
 - Refuse an admin setting the endpoint does not own, or a value that is not a string
+- Update dependencies & translations
 
 ### Fixed
 
 - Stop the dashboard widget from polling once it has been removed
 - Keep the dashboard widget polling after a transient failure, and report once Reddit cannot be reached
-- Show the Chrome and Chromium instructions for registering the protocol handler again
+- Show the Chrome, Chromium and Firefox instructions for registering the protocol handler again
 - Report a dismissed password confirmation in the admin settings instead of saving nothing in silence
 - Show the subreddit icon for a post whose thumbnail is one of Reddit's placeholders
 - Keep a post created in the same second as one already shown
