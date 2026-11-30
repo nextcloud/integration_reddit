@@ -4,6 +4,9 @@
 -->
 # Reddit integration into Nextcloud
 
+**This app is deprecated and no longer maintained.**
+Reddit is closing its public API. Reddit stopped accepting new requests for API access on 31 October 2026. From 12 January 2027, Reddit starts closing access for apps and users that have not registered. Reddit plans to close public access for all remaining apps and users in March 2027. We cannot get API access to test or fix this app. The default Nextcloud Reddit OAuth app no longer works, so users can only connect if an admin already has a Reddit OAuth app of their own and enters its client ID, and its secret if it has one, in the admin settings. Admins who do this should register that Reddit OAuth app at <https://developers.reddit.com/app-registration>, but even then this app will most likely stop working in March 2027. Version 2.4.1 is the last release. This app will not be updated, and the app store will not offer it for Nextcloud 37 or later.
+
 🛸 Reddit integration provides a dashboard widget displaying your recent subscribed news.
 
 ## 🔧 Configuration
@@ -16,17 +19,8 @@ A link to the "Connected accounts" user settings section will be displayed in th
 
 ### Admin settings
 
-There also is a "Connected accounts" **admin** settings section if you want your Nextcloud users to use another OAuth application to authenticate to Reddit. The Nextcloud Reddit OAuth app is used by default.
+There also is a "Connected accounts" **admin** settings section, where an admin can enter the client ID of a Reddit OAuth app of their own, and its secret if it has one. The default Nextcloud Reddit OAuth app no longer works, so users can only connect through a Reddit OAuth app whose client ID the admin enters there.
 
 ## 🛠️ State of maintenance
 
-While there are some things that could be done to further improve this app, the app is currently maintained with **limited effort**. This means:
-
-* The main functionality works for the majority of the use cases
-* We will ensure that the app will continue to work like this for future releases, and we will fix bugs that we classify as 'critical'
-* We will not invest further development resources ourselves in advancing the app with new features
-* We do review and enthusiastically welcome community PR's
-
-We would be more than excited if you would like to collaborate with us. We will merge pull requests for new features and fixes. We also would love to welcome co-maintainers.
-
-If you are a customer of Nextcloud and you have a strong business case for any development of this app, we will consider your wishes for our roadmap. Please contact your account manager to talk about the possibilities.
+This app is deprecated and no longer maintained. See the notice at the top.
