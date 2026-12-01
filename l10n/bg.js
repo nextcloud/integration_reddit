@@ -15,8 +15,6 @@ OC.L10N.register(
     "OAuth access token refused" : " Маркерът за достъп OAuth е отказан",
     "Connected accounts" : "Свързани профили",
     "Reddit integration" : "Reddit интеграция",
-    "Integration of Reddit social news aggregation service" : "Интегриране на Reddit услугата за събиране на социални новини",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Интеграцията на Reddit предоставя изпълним модул за табло, показващ скорошни новини, за които сте абониран.",
     "Reddit admin options saved" : "Опциите за администратор на Reddit са записани",
     "Failed to save Reddit admin options" : "Неуспешно записване на опциите за администратор на Reddit",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Има 3 начина да позволите на потребителите на Nextcloud да използват OAuth за удостоверяване на Reddit:",

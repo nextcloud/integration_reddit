@@ -14,8 +14,6 @@
     "OAuth access token refused" : "OAuth-adgangstokenet blev afvist",
     "Connected accounts" : "Forbundne konti",
     "Reddit integration" : "Reddit-integration",
-    "Integration of Reddit social news aggregation service" : "Integration med Reddit, tjenesten til sociale nyheder",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Reddit-integrationen giver en widget på dashboardet, som viser de seneste nyheder, du abonnerer på.",
     "Password confirmation is required to save these options" : "Du skal bekræfte din adgangskode for at gemme disse indstillinger",
     "Reddit admin options saved" : "Administratorindstillingerne for Reddit er gemt",
     "Failed to save Reddit admin options" : "Administratorindstillingerne for Reddit kunne ikke gemmes",

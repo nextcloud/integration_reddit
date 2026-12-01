@@ -13,8 +13,6 @@
     "OAuth access token refused" : "توکن دسترسی OAuth رد شد",
     "Connected accounts" : "حساب‌های متصل",
     "Reddit integration" : "یکپارچه‌سازی ردیت",
-    "Integration of Reddit social news aggregation service" : "یکپارچه‌سازی سرویس تجمیع اخبار اجتماعی ردیت",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "یکپارچه‌سازی ردیت یک ویجت داشبورد برای نمایش اخبار مشترک اخیر شما فراهم می‌کند.",
     "Reddit admin options saved" : "تنظیمات مدیریت ردیت ذخیره شد",
     "Failed to save Reddit admin options" : "ذخیره تنظیمات مدیریت ردیت ناموفق بود",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "سه روش برای اجازه دادن به کاربران نکست‌کلود برای استفاده از OAuth جهت احراز هویت در ردیت وجود دارد:",

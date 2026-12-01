@@ -13,8 +13,6 @@
     "OAuth access token refused" : "Одбијен је OAuth приступни жетон",
     "Connected accounts" : "Повезани налози",
     "Reddit integration" : "Reddit интеграција",
-    "Integration of Reddit social news aggregation service" : "интеграција Reddit сервиса за агрегацију друштвених вести",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Reddit интеграција обезбеђује виџет контролне табле који приказује скорашње вести на које сте се претплатили.",
     "Reddit admin options saved" : "Сачуване су Reddit админ опције",
     "Failed to save Reddit admin options" : "Није успело чување Reddit админ опција",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Постоји 3 начина која омогућавају да ваши Nextcloud корисници користе OAuth за пријаву на Reddit:",

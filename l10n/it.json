@@ -8,8 +8,6 @@
     "OAuth access token refused" : "Token di accesso OAuth rifiutato",
     "Connected accounts" : "Account connessi",
     "Reddit integration" : "Integrazione Reddit",
-    "Integration of Reddit social news aggregation service" : "Integrazione del servizio di aggregazione sociale delle notizie Reddit.",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "L'integrazione di Reddit fornisce un widget del cruscotto che mostra le ultime notizie sottoscritte.",
     "Reddit admin options saved" : "Opzioni amministrative di Reddit salvate",
     "Failed to save Reddit admin options" : "Salvataggio delle opzioni amministrative di Reddit non riuscito",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Esistono 3 modi per consentire ai tuoi utenti di Nextcloud di utilizzare OAuth per autenticarsi su Reddit:",

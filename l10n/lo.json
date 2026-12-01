@@ -13,8 +13,6 @@
     "OAuth access token refused" : "OAuth access token ຖືກປະຕິເສດ",
     "Connected accounts" : "ບັນຊີທີ່ເຊື່ອມຕໍ່",
     "Reddit integration" : "ການເຊື່ອມໂຍງ Reddit",
-    "Integration of Reddit social news aggregation service" : "ການເຊື່ອມໂຍງບໍລິການລວບລວມຂ່າວສັງຄົມ Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "ການເຊື່ອມໂຍງ Reddit ສະໜອງວິດເຈັດໜ້າກະດານທີ່ສະແດງຂ່າວທີ່ທ່ານສະໝັກໃຊ້ຫຼ້າສຸດ.",
     "Reddit admin options saved" : "ບັນທຶກຕົວເລືອກຜູ້ເບິ່ງແຍງລະບົບ Reddit ແລ້ວ",
     "Failed to save Reddit admin options" : "ລົ້ມເຫຼວໃນການບັນທຶກຕົວເລືອກຜູ້ເບິ່ງແຍງລະບົບ Reddit",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "ມີ 3 ວິທີໃນການອະນຸຍາດໃຫ້ຜູ້ໃຊ້ Nextcloud ຂອງທ່ານໃຊ້ OAuth ເພື່ອຢືນຢັນຕົວຕົນກັບ Reddit:",

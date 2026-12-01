@@ -15,8 +15,6 @@ OC.L10N.register(
     "OAuth access token refused" : "OAuth访问令牌被拒绝",
     "Connected accounts" : "关联账号",
     "Reddit integration" : "Reddit集成",
-    "Integration of Reddit social news aggregation service" : "集成 Reddit 社交新闻聚合服务",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Reddit集成提供了一个仪表板小部件，其显示您最近订阅的新闻。",
     "Reddit admin options saved" : "已保存Reddit管理员选项",
     "Failed to save Reddit admin options" : "保存Reddit管理员选项失败",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "有3种方法允许你的Nextcloud用户使用OAuth认证到Reddit: ",

@@ -13,8 +13,6 @@
     "OAuth access token refused" : "OAuth access token ble avslått",
     "Connected accounts" : "Tilknyttede kontoer",
     "Reddit integration" : "Reddit-integrasjon",
-    "Integration of Reddit social news aggregation service" : "Integrasjon av Reddit sosiale nyhetsaggregeringstjeneste",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Reddit-integrasjon gir en kontrollpanel-widget som viser de siste abonnerte nyhetene dine.",
     "Reddit admin options saved" : "Administrasjonsalternativer for Reddit lagret",
     "Failed to save Reddit admin options" : "Lagring av administrasjonsalternativer for Reddit feilet",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Det er 3 måter å la Nextcloud-brukerne dine bruke OAuth til å autentisere seg til Reddit:",

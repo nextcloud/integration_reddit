@@ -14,8 +14,6 @@
     "OAuth access token refused" : "Token-ul OAuth a fost refuzat",
     "Connected accounts" : "Conturile conectate",
     "Reddit integration" : "Integrare Reddit",
-    "Integration of Reddit social news aggregation service" : "Integrare cu serviciul de agregare a știrilor sociale Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Integrarea Reddit oferă un widget pentru tabloul de bord, care afișează știrile recente din abonamentele tale.",
     "Password confirmation is required to save these options" : "Pentru a salva aceste opțiuni este necesară confirmarea parolei",
     "Reddit admin options saved" : "Opțiunile de administrator Reddit au fost salvate",
     "Failed to save Reddit admin options" : "Salvarea opțiunilor de administrator Reddit a eșuat",

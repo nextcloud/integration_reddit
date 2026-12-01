@@ -13,8 +13,6 @@
     "OAuth access token refused" : "OAuth hozzáférési token elutasítva",
     "Connected accounts" : "Kapcsolt fiókok",
     "Reddit integration" : "Reddit integráció",
-    "Integration of Reddit social news aggregation service" : "A Reddit közösségi hírösszesítő szolgáltatásának integrálása",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "A Reddit integráció egy irányítópult modult kínál, amely megjeleníti a legutóbbi híreket, amelyekre feliratkozott.",
     "Reddit admin options saved" : "A Reddit rendszergazdai beállításai mentve",
     "Failed to save Reddit admin options" : "A Reddit rendszergazdai beállításainak mentése sikertelen",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Háromféleképpen engedélyezheti a Nextcloud felhasználók számára, hogy az OAuth segítségével hitelesítsék magukat a Reddit szolgáltatásban:",

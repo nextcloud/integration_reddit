@@ -15,8 +15,6 @@ OC.L10N.register(
     "OAuth access token refused" : "OAuth access token geweigerd",
     "Connected accounts" : "Verbonden accounts",
     "Reddit integration" : "Reddit integratie",
-    "Integration of Reddit social news aggregation service" : "Integratie met Reddit, sociale nieuwsaggregatiedienst",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Reddit-integratie biedt een dashboardwidget die je recente abonnementsberichten toont.",
     "Reddit admin options saved" : "Reddit admin opties opgeslagen",
     "Failed to save Reddit admin options" : "Kon Reddit admin-opties niet opslaan",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Er zijn 3 manieren waarop je Nextcloud gebruikers OAuth kunnen gebruiken om te authenticeren bij Reddit:",

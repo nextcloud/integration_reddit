@@ -9,8 +9,6 @@
     "OAuth access token refused" : "Žeton OAuth za dostop je bil zavrnjen",
     "Connected accounts" : "Povezani računi",
     "Reddit integration" : "Združevalnik Reddit",
-    "Integration of Reddit social news aggregation service" : "Podpora za storitve zbirnika novic Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Podpora za Reddit omogoča gradnike za prikazovanje pomembnih naročenih novic.",
     "Reddit admin options saved" : "Skrbniške nastavitve povezave Reddit so shranjene",
     "Failed to save Reddit admin options" : "Shranjevanje skrbniških nastavitev računa Reddit je spodletelo",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Na voljo so 3 načini za omogočanje uporabe OAuth za overitev povezave z okoljem Reddit:",

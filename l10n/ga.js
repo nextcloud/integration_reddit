@@ -16,8 +16,6 @@ OC.L10N.register(
     "OAuth access token refused" : "Diúltaíodh comhartha rochtana OAuth",
     "Connected accounts" : "Cuntais nasctha",
     "Reddit integration" : "Comhtháthú Reddit",
-    "Integration of Reddit social news aggregation service" : "Comhtháthú na seirbhíse comhiomlánaithe nuachta sóisialta Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Soláthraíonn comhtháthú Reddit giuirléid deais a thaispeánann do nuacht suibscríofa le déanaí.",
     "Password confirmation is required to save these options" : "Teastaíonn deimhniú pasfhocail chun na roghanna seo a shábháil",
     "Reddit admin options saved" : "Roghanna riaracháin Reddit sábháilte",
     "Failed to save Reddit admin options" : "Theip ar shábháil roghanna riaracháin Reddit",

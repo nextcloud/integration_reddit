@@ -16,8 +16,6 @@ OC.L10N.register(
     "OAuth access token refused" : "Prístupový token OAuth bol zamietnutý",
     "Connected accounts" : "Prepojené účty",
     "Reddit integration" : "Integrácia Redditu",
-    "Integration of Reddit social news aggregation service" : "Integrácia služby agregácie sociálnych správ Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Integrácia Reddit poskytuje miniaplikáciu na nástenke, ktorá zobrazuje váš nedávny obsah z odberov.",
     "Password confirmation is required to save these options" : "Na uloženie týchto nastavení sa vyžaduje potvrdenie hesla",
     "Reddit admin options saved" : "Možnosti administrátora Reddit boli uložené",
     "Failed to save Reddit admin options" : "Nepodarilo sa uložiť možnosti administrátora Reddit",

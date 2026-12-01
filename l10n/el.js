@@ -15,8 +15,6 @@ OC.L10N.register(
     "OAuth access token refused" : "Το διακριτικό πρόσβασης OAuth απορρίφθηκε",
     "Connected accounts" : "Συνδεδεμένοι λογαριασμοί",
     "Reddit integration" : "Ενσωμάτωση Reddit",
-    "Integration of Reddit social news aggregation service" : "Ενσωμάτωση της υπηρεσίας συγκέντρωσης κοινωνικών ειδήσεων Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Η ενσωμάτωση Reddit παρέχει ένα widget πίνακα ελέγχου που εμφανίζει τις πρόσφατες εγγεγραμμένες ειδήσεις σας.",
     "Reddit admin options saved" : "Οι επιλογές διαχειριστή Reddit αποθηκεύτηκαν",
     "Failed to save Reddit admin options" : "Αποτυχία αποθήκευσης των επιλογών διαχειριστή Reddit",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Υπάρχουν 3 τρόποι για να επιτρέψετε στους χρήστες σας του Nextcloud να χρησιμοποιούν το OAuth για έλεγχο ταυτότητας στο Reddit:",

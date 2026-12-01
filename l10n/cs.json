@@ -13,8 +13,6 @@
     "OAuth access token refused" : "OAuth přístupový token odmítnut",
     "Connected accounts" : "Propojené účty",
     "Reddit integration" : "Napojení na Reddit",
-    "Integration of Reddit social news aggregation service" : "Napojení na službu Reddit – sociální síť pro agregování vydaných článků",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Napojení na Reddit poskytuje ovládací prvek na nástěnku, zobrazující nedávné novinky, k jejichž odběru jste přihlášení.",
     "Reddit admin options saved" : "Předvolby správy Reddit uloženy",
     "Failed to save Reddit admin options" : "Nepodařilo se uložit předvolby správy Reddit",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Jsou tři možnosti, jak svým Nextcloud uživatelům můžete umožnit používat OAuth pro ověření pomocí Reddit:",

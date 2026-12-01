@@ -15,8 +15,6 @@ OC.L10N.register(
     "OAuth access token refused" : "OAuth زىيارەت بەلگىسى رەت قىلىندى",
     "Connected accounts" : "ئۇلانغان ھېساباتلار",
     "Reddit integration" : "Reddit بىرلەشتۈرۈش",
-    "Integration of Reddit social news aggregation service" : "Reddit ئىجتىمائىي خەۋەر توپلاش مۇلازىمىتىنى بىرلەشتۈرۈش",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Reddit بىرلەشتۈرۈش يېقىنقى مۇشتەرىلىك خەۋەرلىرىڭىزنى كۆرسىتىدىغان باشقۇرۇش تاختىسى كىچىك قورالى بىلەن تەمىنلەيدۇ.",
     "Reddit admin options saved" : "باشقۇرغۇچى تاللانمىلىرىنى قايتا تەھرىرلەڭ",
     "Failed to save Reddit admin options" : "Reddit باشقۇرۇش تاللانمىلىرىنى ساقلىيالمىدى",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Nextcloud ئىشلەتكۈچىلىرىڭىزنىڭ OAuth نى ئىشلىتىپ Reddit غا دەلىللىشىگە يول قويۇشنىڭ 3 خىل ئۇسۇلى بار:",

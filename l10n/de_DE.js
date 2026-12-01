@@ -16,8 +16,6 @@ OC.L10N.register(
     "OAuth access token refused" : "OAuth-Zugriffstoken abgelehnt",
     "Connected accounts" : "Verbundene Konten",
     "Reddit integration" : "Reddit-Einbindung",
-    "Integration of Reddit social news aggregation service" : "Integration des Reddit Social News Aggregation Service",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Die Reddit-Integration bietet ein Dashboard-Widget, das Ihre zuletzt abonnierten Nachrichten anzeigt.",
     "Password confirmation is required to save these options" : "Zum Speichern dieser Optionen ist eine Passwortbestätigung erforderlich",
     "Reddit admin options saved" : "Reddit-Administrationseinstellungen gespeichert",
     "Failed to save Reddit admin options" : "Reddit-Administrationseinstellungen konnten nicht gespeichert werden",

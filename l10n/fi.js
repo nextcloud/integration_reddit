@@ -10,7 +10,6 @@ OC.L10N.register(
     "OAuth access token refused" : "OAuth-valtuutus hylätty",
     "Connected accounts" : "Yhdistetyt tilit",
     "Reddit integration" : "Reddit-integraatio",
-    "Integration of Reddit social news aggregation service" : "Reddit-sosiaalisen uutisalustan integraatio",
     "Reddit admin options saved" : "Redditin ylläpitoasetukset tallennettu",
     "Failed to save Reddit admin options" : "Redditin ylläpitoasetusten tallentaminen epäonnistui",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Redditin OAuth-valtuutuksen hyväksymiseen on kolme eri tapaa:",

@@ -16,8 +16,6 @@ OC.L10N.register(
     "OAuth access token refused" : "Token de acesso OAuth recusado",
     "Connected accounts" : "Contas conectadas",
     "Reddit integration" : "Integração Reddit",
-    "Integration of Reddit social news aggregation service" : "Integração do serviço de agregação de notícias sociais Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "A integração do Reddit fornece um widget de painel exibindo as notícias assinadas recentes.",
     "Password confirmation is required to save these options" : "É necessário confirmar a senha para salvar essas opções",
     "Reddit admin options saved" : "Opções de administração do Reddit salvas",
     "Failed to save Reddit admin options" : "Falha ao salvar as opções de administração do Reddit",

@@ -14,8 +14,6 @@
     "OAuth access token refused" : "OAuth erişim kodu reddedildi",
     "Connected accounts" : "Bağlı hesaplar",
     "Reddit integration" : "Reddit bütünleştirmesi",
-    "Integration of Reddit social news aggregation service" : "Reddit sosyal ağ haberleri birleştirme hizmeti bütünleştirmesi",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Reddit bütünleştirmesi abone olduğunuz kanalların son haberlerini görüntüleyen bir pano bileşeni sağlar.",
     "Password confirmation is required to save these options" : "Bu seçenekleri kaydetmek için parola ile doğrulama zorunludur",
     "Reddit admin options saved" : "Reddit yönetici ayarları kaydedildi",
     "Failed to save Reddit admin options" : "Reddit yönetici ayarları kaydedilemedi",

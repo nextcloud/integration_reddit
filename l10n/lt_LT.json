@@ -13,8 +13,6 @@
     "OAuth access token refused" : "„OAuth“ prieigos žymuo atmestas",
     "Connected accounts" : "Prijungtos paskyros",
     "Reddit integration" : "„Reddit“ integracija",
-    "Integration of Reddit social news aggregation service" : "„Reddit“ socialinių naujienų agregavimo paslaugos integracija",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "„Reddit“ integracija suteikia skydelio valdiklį, kuriame rodomos jūsų naujausios prenumeruotos naujienos.",
     "Reddit admin options saved" : "„Reddit“ administratoriaus nustatymai išsaugoti",
     "Failed to save Reddit admin options" : "Nepavyko išsaugoti „Reddit“ administratoriaus parinkčių",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Yra 3 būdai, kaip leisti „Nextcloud“ vartotojams naudoti „OAuth“ autentifikavimui „Reddit“:",

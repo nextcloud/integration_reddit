@@ -14,8 +14,6 @@
     "OAuth access token refused" : "OAuthi tunnusluba pole õige.",
     "Connected accounts" : "Ühendatud kasutajakontod",
     "Reddit integration" : "Redditi lõiming",
-    "Integration of Reddit social news aggregation service" : "Redditi sotsiaalvõrgu ja uudistesaidi lõiming",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Reddit lõiming võimaldab kasutada juhtpaneeli vidinat, mis kuvab sinu tellitud viimaseid uudiseid.",
     "Password confirmation is required to save these options" : "Nende valikute salvestamisel pead seda kinnitama salasõnaga",
     "Reddit admin options saved" : "Redditi haldusseadistused on salvestatud",
     "Failed to save Reddit admin options" : "Redditi haldusseadistuste salvestamine ei õnnestunud",

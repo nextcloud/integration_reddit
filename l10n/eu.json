@@ -10,8 +10,6 @@
     "OAuth access token refused" : "QAuth sarbide tokena ukatua izan da",
     "Connected accounts" : "Konektaturiko kontuak",
     "Reddit integration" : "Reddit integrazioa",
-    "Integration of Reddit social news aggregation service" : "Reddit albiste sozialen agregatze zerbitzuaren integrazioa",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Reddit integrazioak zure harpidetzetako argitalpen berriak erakusten dituen panel-trepeta  eskaintzen du.",
     "Reddit admin options saved" : "Reddit administratzaile aukerak ondo gorde dira",
     "Failed to save Reddit admin options" : "Reddit administratzaile aukerak gordetzeak huts egin du",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "3 modu daude zure Nextcloud erabiltzaileek Reddit-era autentifikatzeko OAuth erabil dezaten:",

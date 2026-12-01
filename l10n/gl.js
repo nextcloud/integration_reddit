@@ -15,8 +15,6 @@ OC.L10N.register(
     "OAuth access token refused" : "Foi rexeitado o testemuño de acceso de OAuth",
     "Connected accounts" : "Contas conectadas",
     "Reddit integration" : "Integración de Reddit",
-    "Integration of Reddit social news aggregation service" : "Integración co servizo de agregación de novas sociais de Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "A integración de Reddit fornece un trebello de taboleiro que amosa as súas novas subscritas recentes.",
     "Reddit admin options saved" : "Gardáronse as opcións de administración de Reddit",
     "Failed to save Reddit admin options" : "Produciuse un fallo ao gardar as opcións de administración de Reddit.",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Hai 3 xeitos de permitir que os usuarios de Nextcloud usen OAuth para autenticarse no Reddit:",

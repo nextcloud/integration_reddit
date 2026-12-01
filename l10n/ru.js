@@ -16,8 +16,6 @@ OC.L10N.register(
     "OAuth access token refused" : "Токен доступа OAuth отклонён",
     "Connected accounts" : "Подключённые учётные записи",
     "Reddit integration" : "Интеграция с Reddit",
-    "Integration of Reddit social news aggregation service" : "Интеграция службы агрегации социальных новостей Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Интеграция с Reddit добавляет на панель виджет с последними новостями из ваших подписок.",
     "Password confirmation is required to save these options" : "Чтобы сохранить эти параметры, нужно подтвердить пароль",
     "Reddit admin options saved" : "Параметры администратора Reddit сохранены",
     "Failed to save Reddit admin options" : "Не удалось сохранить параметры администратора Reddit",

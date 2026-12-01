@@ -15,8 +15,6 @@ OC.L10N.register(
     "OAuth access token refused" : "أمارة token مرفوضة",
     "Connected accounts" : "حسابات مترابطة",
     "Reddit integration" : "مُكاملة Reddit",
-    "Integration of Reddit social news aggregation service" : "مُكاملة خدمة Reddit لتجميع الأخبار الاجتماعية",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "تُوفّر مُكاملة Reddit أداة لوحة معلومات عناصر واجهة المستخدم التي تعرض آخر الأخبار التي اشتركت فيها.",
     "Reddit admin options saved" : "تم حفظ خيارات مشرف Reddit‏ ",
     "Failed to save Reddit admin options" : "فشل في حفظ خيارات مشرف Reddit ‏ ",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "هناك 3 طرق للسماح لمستخدمي نكست كلاود باستخدام تطبيق OAuth للمصادقة على Reddit:",

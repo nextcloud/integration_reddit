@@ -13,8 +13,6 @@
     "OAuth access token refused" : "Ufikiaji wa token za OAuth umekataliwa",
     "Connected accounts" : "Akaunti zilizounganishwa",
     "Reddit integration" : "Ujumuishaji wa Reddit",
-    "Integration of Reddit social news aggregation service" : "Ujumuishaji wa huduma ya mkusanyiko wa habari za kijamii za Reddit",
-    "Reddit integration provides a dashboard widget displaying your recent subscribed news." : "Ujumuishaji wa Reddit hutoa wijeti ya dashibodi inayoonyesha habari ulizofuatilia hivi majuzi.",
     "Reddit admin options saved" : "Chaguo za msimamizi wa Reddit zimehifadhiwa",
     "Failed to save Reddit admin options" : "Imeshindwa kuhifadhi chaguo za msimamizi wa Reddit",
     "There are 3 ways to allow your Nextcloud users to use OAuth to authenticate to Reddit:" : "Kuna njia 3 za kuruhusu watumiaji wako wa Nextcloud kutumia OAuth kuthibitisha kwa Reddit:",
