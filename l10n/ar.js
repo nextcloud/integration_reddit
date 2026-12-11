@@ -12,6 +12,7 @@ OC.L10N.register(
     "Bad HTTP method" : "دالة HTTP  غير صحيحة",
     "Bad credentials" : "بيانات تسجيل الدخول غير صحيحة",
     "Failed to get Reddit news" : "فشل في الحصول على أخبار Reddit ",
+    "Could not reach Reddit" : "تعذّر الوصول إلى Reddit",
     "OAuth access token refused" : "أمارة token مرفوضة",
     "Connected accounts" : "حسابات مترابطة",
     "Reddit integration" : "مُكاملة Reddit",
