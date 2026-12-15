@@ -21,6 +21,16 @@ A link to the "Connected accounts" user settings section will be displayed in th
 
 There also is a "Connected accounts" **admin** settings section, where an admin can enter the client ID of a Reddit OAuth app of their own, and its secret if it has one. The default Nextcloud Reddit OAuth app no longer works, so users can only connect through a Reddit OAuth app whose client ID the admin enters there.
 
+## Audit log
+
+With the Auditing / Logging app (`admin_audit`) enabled, these actions are written to the audit log:
+
+| Operation | Logged when |
+| --- | --- |
+| `integration_reddit.oauth_client.updated` | An admin changes the Reddit OAuth client ID or secret (setting names are logged, not their values) |
+| `integration_reddit.account.connected` | A user connects their Reddit account (the Reddit user ID is logged, not the tokens) |
+| `integration_reddit.account.disconnected` | A user disconnects their Reddit account |
+
 ## 🛠️ State of maintenance
 
 This app is deprecated and no longer maintained. See the notice at the top.

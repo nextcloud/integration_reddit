@@ -11,4 +11,5 @@ use OCA\Reddit\AppInfo\Application;
 
 // remain compatible with stable26
 \OC_App::loadApp(Application::APP_ID);
+\OC::$composerAutoloader->addPsr4('OCA\\Reddit\\Tests\\', __DIR__ . '/unit/', true);
 OC_Hook::clear();

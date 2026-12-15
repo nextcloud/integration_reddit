@@ -9,6 +9,8 @@ namespace OCA\Reddit\Controller;
 
 use DateTime;
 use OCA\Reddit\AppInfo\Application;
+use OCA\Reddit\AuditLog\AuditLogger;
+use OCA\Reddit\AuditLog\Operation;
 use OCA\Reddit\Service\RedditAPIService;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
@@ -36,6 +38,7 @@ class ConfigController extends Controller {
 		private IL10N $l,
 		private ICrypto $crypto,
 		private RedditAPIService $redditAPIService,
+		private AuditLogger $auditLogger,
 		private ?string $userId,
 	) {
 		parent::__construct($appName, $request);
@@ -60,6 +63,9 @@ class ConfigController extends Controller {
 			$this->config->setUserValue($this->userId, Application::APP_ID, 'user_id', '');
 			$this->config->setUserValue($this->userId, Application::APP_ID, 'token', '');
 			$this->config->setUserValue($this->userId, Application::APP_ID, 'refresh_token', '');
+			$this->auditLogger->log(Operation::AccountDisconnected, 'User %s disconnected their Reddit account', [
+				'userId' => (string)$this->userId,
+			]);
 		}
 		return new DataResponse(1);
 	}
@@ -90,6 +96,11 @@ class ConfigController extends Controller {
 				$value = $this->crypto->encrypt($value);
 			}
 			$this->appConfig->setAppValueString($key, $value, lazy: true);
+		}
+		if ($values !== []) {
+			$this->auditLogger->log(Operation::OAuthClientUpdated, 'Reddit OAuth client settings were changed: %s', [
+				'changedKeys' => implode(', ', array_keys($values)),
+			]);
 		}
 		return new DataResponse([]);
 	}
@@ -198,12 +209,18 @@ class ConfigController extends Controller {
 				// get user information
 				$info = $this->redditAPIService->request($this->userId, 'api/v1/me');
 				if (isset($info['id'], $info['name'])) {
-					$this->config->setUserValue($this->userId, Application::APP_ID, 'user_id', $info['id']);
-					$this->config->setUserValue($this->userId, Application::APP_ID, 'user_name', $info['name']);
+					$redditUserId = $info['id'];
+					$redditUserName = $info['name'];
 				} else {
-					$this->config->setUserValue($this->userId, Application::APP_ID, 'user_id', '??');
-					$this->config->setUserValue($this->userId, Application::APP_ID, 'user_name', '??');
+					$redditUserId = '??';
+					$redditUserName = '??';
 				}
+				$this->config->setUserValue($this->userId, Application::APP_ID, 'user_id', $redditUserId);
+				$this->config->setUserValue($this->userId, Application::APP_ID, 'user_name', $redditUserName);
+				$this->auditLogger->log(Operation::AccountConnected, 'User %s connected the Reddit account %s', [
+					'userId' => $this->userId,
+					'redditUserId' => (string)$redditUserId,
+				]);
 				return new RedirectResponse(
 					$this->urlGenerator->linkToRoute('settings.PersonalSettings.index', ['section' => 'connected-accounts'])
 					. '?redditToken=success'

@@ -8,6 +8,8 @@
 namespace OCA\Reddit\Tests;
 
 use OCA\Reddit\AppInfo\Application;
+use OCA\Reddit\AuditLog\AuditLogger;
+use OCA\Reddit\AuditLog\Operation;
 use OCA\Reddit\Controller\ConfigController;
 use OCA\Reddit\Service\RedditAPIService;
 use OCP\AppFramework\Http;
@@ -25,6 +27,7 @@ class ConfigControllerTest extends TestCase {
 	private IAppConfig&MockObject $appConfig;
 	private IConfig&MockObject $config;
 	private RedditAPIService&MockObject $apiService;
+	private AuditLogger&MockObject $auditLogger;
 	/** @var array<string, array{string, bool}> */
 	private array $written = [];
 
@@ -42,6 +45,7 @@ class ConfigControllerTest extends TestCase {
 		// what the server hands a read of a lazy row through IConfig
 		$this->config->method('getAppValue')->willReturnCallback(fn ($app, $key, $default = '') => $default);
 		$this->apiService = $this->createMock(RedditAPIService::class);
+		$this->auditLogger = $this->createMock(AuditLogger::class);
 	}
 
 	private function controller(): ConfigController {
@@ -60,11 +64,16 @@ class ConfigControllerTest extends TestCase {
 			$l10n,
 			$crypto,
 			$this->apiService,
+			$this->auditLogger,
 			'alice',
 		);
 	}
 
 	public function testTheClientIsStoredLazily(): void {
+		$this->auditLogger->expects($this->once())
+			->method('log')
+			->with(Operation::OAuthClientUpdated, 'Reddit OAuth client settings were changed: %s', ['changedKeys' => 'client_id, client_secret']);
+
 		$this->controller()->setSensitiveAdminConfig(['client_id' => 'my-client', 'client_secret' => 's3cret']);
 
 		$this->assertSame([
@@ -74,6 +83,8 @@ class ConfigControllerTest extends TestCase {
 	}
 
 	public function testAnAdminValueIsStoredLazily(): void {
+		$this->auditLogger->expects($this->never())->method('log');
+
 		$this->controller()->setAdminConfig(['link_preview_enabled' => '0']);
 
 		$this->assertSame(['link_preview_enabled' => ['0', true]], $this->written);
@@ -87,6 +98,8 @@ class ConfigControllerTest extends TestCase {
 	 * @dataProvider provideKeysTheEndpointDoesNotOwn
 	 */
 	public function testAKeyTheEndpointDoesNotOwnChangesNothing(string $endpoint, array $values): void {
+		$this->auditLogger->expects($this->never())->method('log');
+
 		$response = $this->controller()->$endpoint($values);
 
 		$this->assertSame(Http::STATUS_BAD_REQUEST, $response->getStatus());
@@ -106,6 +119,8 @@ class ConfigControllerTest extends TestCase {
 	 * @dataProvider provideValuesThatAreNotStrings
 	 */
 	public function testAValueThatIsNotAStringChangesNothing(string $endpoint, array $values): void {
+		$this->auditLogger->expects($this->never())->method('log');
+
 		$response = $this->controller()->$endpoint($values);
 
 		$this->assertSame(Http::STATUS_BAD_REQUEST, $response->getStatus());
@@ -143,6 +158,7 @@ class ConfigControllerTest extends TestCase {
 			->method('requestOAuthAccessToken')
 			->with($clientId, $clientSecret, $this->anything(), 'POST')
 			->willReturn(['error' => 'refused']);
+		$this->auditLogger->expects($this->never())->method('log');
 
 		$this->controller()->oauthRedirect('the-code', 'the-state');
 	}
@@ -173,6 +189,75 @@ class ConfigControllerTest extends TestCase {
 		return [
 			'none ever stored' => [[]],
 			'cleared by the admin' => [['client_id' => '', 'client_secret' => '']],
+		];
+	}
+
+	public function testEmptyAdminValuesAreNotLogged(): void {
+		$this->auditLogger->expects($this->never())->method('log');
+
+		$this->controller()->setSensitiveAdminConfig([]);
+	}
+
+	public function testDisconnectingIsLogged(): void {
+		$this->auditLogger->expects($this->once())
+			->method('log')
+			->with(Operation::AccountDisconnected, 'User %s disconnected their Reddit account', ['userId' => 'alice']);
+
+		$this->controller()->setConfig(['user_name' => '']);
+	}
+
+	public function testOtherUserValuesAreNotLogged(): void {
+		$this->auditLogger->expects($this->never())->method('log');
+
+		$this->controller()->setConfig(['some_user_value' => '1']);
+	}
+
+	/**
+	 * Answers the OAuth redirect with a matching state and a token exchange
+	 * returning $tokens, then reads the Reddit user from $me.
+	 */
+	private function answerOAuthRedirect(string $state, array $tokens, array $me): void {
+		$this->appConfig->method('getAppValueString')->willReturnArgument(1);
+		$this->config->method('getUserValue')->willReturnCallback(
+			fn ($userId, $appName, $key, $default = '') => $key === 'oauth_state' ? 'the-state' : $default
+		);
+		$this->apiService->method('requestOAuthAccessToken')->willReturn($tokens);
+		$this->apiService->method('request')->with('alice', 'api/v1/me')->willReturn($me);
+
+		$this->controller()->oauthRedirect('the-code', $state);
+	}
+
+	/**
+	 * @dataProvider provideRedditUsers
+	 */
+	public function testConnectingIsLogged(array $me, string $redditUserId): void {
+		$this->auditLogger->expects($this->once())
+			->method('log')
+			->with(Operation::AccountConnected, 'User %s connected the Reddit account %s', ['userId' => 'alice', 'redditUserId' => $redditUserId]);
+
+		$this->answerOAuthRedirect('the-state', ['access_token' => 'access', 'refresh_token' => 'refresh'], $me);
+	}
+
+	public static function provideRedditUsers(): array {
+		return [
+			'known user' => [['id' => 't2_abc', 'name' => 'reddit_alice'], 't2_abc'],
+			'unknown user' => [[], '??'],
+		];
+	}
+
+	/**
+	 * @dataProvider provideFailedConnections
+	 */
+	public function testAFailedConnectionIsNotLogged(string $state, array $tokens): void {
+		$this->auditLogger->expects($this->never())->method('log');
+
+		$this->answerOAuthRedirect($state, $tokens, ['id' => 't2_abc', 'name' => 'reddit_alice']);
+	}
+
+	public static function provideFailedConnections(): array {
+		return [
+			'state mismatch' => ['another-state', ['access_token' => 'access', 'refresh_token' => 'refresh']],
+			'no refresh token' => ['the-state', ['access_token' => 'access']],
 		];
 	}
 }
